@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c4e7kmqpj88xk"]
+
+[ext_resource type="Script" uid="uid://d1wkc8aksi7ag" path="res://main.gd" id="1_80nbo"]
+
+[sub_resource type="DrawableTexture2D" id="DrawableTexture2D_ikcl0"]
+
+[node name="Game" type="Node2D" unique_id=1751180088]
+script = ExtResource("1_80nbo")
+
+[node name="Block" type="Sprite2D" parent="." unique_id=163959923]
+visible = false
+modulate = Color(0, 1, 0, 1)
+position = Vector2(30, 25)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("DrawableTexture2D_ikcl0")
